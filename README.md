@@ -1,6 +1,10 @@
-# Hi, I'm Diana 👋
+# Hi, I’m Diana 👋
 
-Technology and Cybersecurity professional with experience spanning enterprise application administration, identity and access management (IAM), security analysis, security auditing, AI evaluation, software quality assessment, technical documentation, and enterprise technology support. My work combines technology operations, cybersecurity, technical analysis, and AI evaluation to improve the quality, security, and reliability of systems and digital products.
+Technology and cybersecurity professional with hands-on experience across enterprise application administration, identity and access management (IAM), security analysis, auditing, AI evaluation, and workflow automation.
+
+My work focuses on improving the security, reliability, and quality of systems by combining technical analysis, operational support, and structured evaluation. I focus on reviewing and improving processes, identifying risks, and building practical solutions that support both security and business needs.
+
+---
 
 ## Areas of Interest
 
@@ -10,81 +14,77 @@ Technology and Cybersecurity professional with experience spanning enterprise ap
 * Identity & Access Management (IAM)
 * Application Security
 * Enterprise Applications
-* Python
-* SQL
+* AI Agents & Workflow Automation
+* Python & SQL
+
+---
 
 ## Technical Skills
 
-### Cybersecurity & IT
+**Cybersecurity & Security Operations:** Security analysis, security monitoring, security auditing, vulnerability management, incident response, threat detection, risk assessment, application security, security testing
 
-* Identity & Access Management (IAM)
-* User Provisioning & Access Control
-* Security Analysis
-* Security Auditing
-* Vulnerability Management
-* Incident Response
-* Role-Based Access Control (RBAC)
-* Enterprise Application Administration
+**Identity & Access Management (IAM):** User provisioning, access control, role-based access control (RBAC), access reviews, access governance, least privilege, segregation of duties (SoD)
 
-### Software & Data
+**Network & Infrastructure Security:** TCP/IP, network security, firewall concepts, intrusion detection and prevention (IDS/IPS), network traffic analysis, vulnerability scanning, endpoint security, encryption and data protection
 
-* Python
-* SQL
-* JavaScript
-* HTML & CSS
-* React
-* TypeScript
+**Enterprise Applications:** Enterprise application administration, user lifecycle management, application security configuration, system administration, change management, vendor coordination, enterprise technology support
 
-### Platforms & Tools
+**Software & Data:** Python, SQL, JavaScript, TypeScript, HTML/CSS, React, API integration, data analysis, code review, software quality assessment
 
-* Kali Linux
-* Docker
-* Git & GitHub
-* VS Code
-* WitFoo
-* Splunk
+**AI & Automation:** AI evaluation, preference ranking, response quality assessment, AI benchmarking, AI agents, workflow automation, agent workflow design, human-in-the-loop systems
 
-### AI & Quality
+**Platforms & Tools:** Git, GitHub, Docker, Kali Linux, Linux, Windows Server, Visual Studio Code, Splunk, WitFoo, PeopleSoft, Active Directory, Microsoft 365, Concur
 
-* AI Evaluation
-* Preference Ranking
-* Software Quality Assessment
-* Technical Documentation
-* Technical Review & Analysis
+**Documentation & Analysis:** Technical documentation, technical review, requirements analysis, root cause analysis, process improvement, report writing, security findings and recommendations
+
+---
 
 ## Professional Experience Highlights
 
 * Enterprise Application Administration
 * Identity & Access Management (IAM)
-* Security Analysis & Incident Response
+* Security Analysis, Testing & Incident Response
 * Security Auditing & Access Reviews
 * User Provisioning & Access Control
 * Role-Based Access Control (RBAC)
 * AI Evaluation & Preference Ranking
-* Technical Documentation & Process Improvement
+* Workflow Automation & Process Improvement
+* AI Agent & Workflow Development
+* Technical Documentation & Operational Improvement
 * Enterprise Technology Support
+
+---
 
 ## Current Focus
 
-* AI Evaluation and Benchmarking
+* AI Evaluation & Benchmarking
 * Software Quality Analysis
 * Cybersecurity Operations
-* Technical Review and Documentation
+* AI Agents & Workflow Automation
+* Technical Review & Documentation
 * Expanding Skills in Python and AI Technologies
 
-## Featured Repository
+---
+
+## Featured Repositories
 
 ### Code Review Portfolio
 
-Examples include:
+Security reviews, vulnerability assessments, software quality analysis, and AI evaluation examples.
 
-* Python Security Reviews
-* SQL Vulnerability Analysis
-* AI Response Ranking Examples
-* Software Quality Assessments
-* Technical Review Exercises
+### Agent Automation Lab
+
+Experiments, workflows, and practical projects focused on AI agents, automation, and task orchestration.
+
+### Cybersecurity Lab
+
+Hands-on projects covering security analysis, vulnerability assessment, access control, security testing, and operational security concepts.
+
+---
 
 ## Education
 
-* Master of Science (M.S.) in Cybersecurity
-* Bachelor of Science (B.S.) in Information Technology, Information Assurance & Security Concentration
+**Master of Science (M.S.) in Cybersecurity**
+
+**Bachelor of Science (B.S.) in Information Technology**
+*Information Assurance & Security Concentration*
