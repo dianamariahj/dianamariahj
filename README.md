@@ -140,24 +140,6 @@ The project will follow an incremental, requirements-driven development approach
 
 The final technology stack and application scope will be determined through requirements analysis and technical design.
 
-### PeopleSoft Security Audit v1.1.0
-
-![Status](https://img.shields.io/badge/Status-Planned-orange?style=flat-square)
-
-The next planned feature release will introduce a dedicated Role Setup Reference module to centralize reference information and complement existing security administration workflows.
-
-Development will focus on:
-
-- Reference data architecture.
-- Searchable documentation and reference management.
-- Integration with existing application modules.
-- Database schema evolution and migration.
-- Automated regression testing.
-- Backward compatibility.
-- Cross-platform release validation.
-
-[View the Development Roadmap](https://github.com/dianamariahj/peoplesoft-security-audit-application/blob/main/ROADMAP.md)
-
 ---
 
 ## Technical Expertise
@@ -347,19 +329,6 @@ My AI evaluation work emphasizes technical accuracy, evidence-based reasoning, s
 | Development Environments | Visual Studio Code, Python virtual environments |
 | Containerization | Docker |
 
-### Enterprise IT & Security
-
-| Category | Technologies |
-|---|---|
-| Operating Systems | macOS, Windows, Windows Server, Linux, Kali Linux |
-| Enterprise Applications | PeopleSoft, Concur |
-| Identity & Access | Active Directory, Microsoft Entra ID |
-| Productivity Platforms | Microsoft 365 |
-| Application Infrastructure | Apache Tomcat |
-| Security Monitoring | Splunk, WitFoo |
-| Security Administration | RBAC, access governance, security auditing |
-| IT Operations | Application administration, change management, technical support |
-
 ### Expanding Development Stack
 
 | Technology | Development Focus |
@@ -377,40 +346,9 @@ My AI evaluation work emphasizes technical accuracy, evidence-based reasoning, s
 
 ## Engineering Approach
 
-I approach software development and technical projects through an incremental, requirements-driven process that emphasizes functionality, security, maintainability, and continuous validation.
+I follow an incremental, requirements-driven development approach that emphasizes security, functionality, data integrity, performance, and maintainability.
 
-```mermaid
-flowchart TD
-    A[Identify the Problem] --> B[Gather and Analyze Requirements]
-    B --> C[Design Architecture and Data Model]
-    C --> D[Implement Core Functionality]
-    D --> E[Automated Testing and Validation]
-    E --> F{Requirements Satisfied?}
-    F -->|No| G[Review and Refine]
-    G --> D
-    F -->|Yes| H[Interface Development and Integration]
-    H --> I[Code Review and Optimization]
-    I --> J[Regression and Security Validation]
-    J --> K[Package or Deploy]
-    K --> L[Document and Release]
-    L --> M[Maintain and Improve]
-    M -.-> B
-```
-
-### Development Principles
-
-- Security-conscious design.
-- Requirements-driven development.
-- Practical solutions over unnecessary complexity.
-- Modular and maintainable architecture.
-- Incremental development and validation.
-- Separation of presentation, business logic, and data management.
-- Data integrity and accuracy.
-- Performance-conscious implementation.
-- Structured code review.
-- Automated regression testing.
-- Clear technical documentation.
-- Continuous learning and improvement.
+My development process incorporates modular architecture, structured code review, automated testing, continuous validation, and technical documentation. I prioritize practical solutions over unnecessary complexity while ensuring applications remain reliable, scalable, and aligned with business requirements.
 
 ---
 
@@ -455,35 +393,6 @@ Hands-on projects and exercises covering:
 - Application security.
 - Operational security concepts.
 - Security monitoring and investigation.
-
----
-
-## Current Development & Learning
-
-| Project or Focus Area | Status |
-|---|---|
-| PeopleSoft Security Audit v1.0.0 | Completed |
-| PeopleSoft Security Audit v1.1.0 | Planned |
-| Full-Stack Business Management Application | Planning |
-| Django Web Application Development | Active Learning |
-| Full-Stack Application Architecture | Active Learning |
-| AI Evaluation and Technical Code Review | Ongoing |
-| AI Agents and Intelligent Automation | Ongoing |
-| Cybersecurity and Enterprise Application Security | Ongoing |
-| Software Engineering Portfolio Development | Ongoing |
-
-My current development goals include:
-
-- Building practical desktop and web applications.
-- Expanding my full-stack software development capabilities.
-- Developing Django-based business applications.
-- Strengthening backend architecture and database design skills.
-- Expanding API development and integration capabilities.
-- Improving software quality through structured testing and code review.
-- Exploring intelligent automation and AI agent development.
-- Applying cybersecurity principles throughout the software development lifecycle.
-- Building maintainable solutions for real-world business requirements.
-- Continuing to expand my professional software engineering portfolio.
 
 ---
 
