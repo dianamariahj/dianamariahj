@@ -41,7 +41,6 @@ I enjoy solving real-world technical and operational challenges by combining sec
 
 ![Status](https://img.shields.io/badge/Status-v1.0.0%20Complete-brightgreen?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat-square)
-![Tests](https://img.shields.io/badge/Application%20Tests-67%20Passed-brightgreen?style=flat-square)
 
 A cross-platform desktop application designed to streamline enterprise security access reviews, role validation, and periodic access recertification through intelligent role discovery, automated access comparison, historical audit evidence, and reporting.
 
@@ -60,14 +59,13 @@ A cross-platform desktop application designed to streamline enterprise security 
 [Architecture](https://github.com/dianamariahj/peoplesoft-security-audit-application/blob/main/docs/ARCHITECTURE.md) |
 [Code Samples](https://github.com/dianamariahj/peoplesoft-security-audit-application/tree/main/code-samples) |
 [Benchmarks](https://github.com/dianamariahj/peoplesoft-security-audit-application/tree/main/benchmarks) |
-[Screenshots](https://github.com/dianamariahj/peoplesoft-security-audit-application/tree/main/screenshots) |
-[Roadmap](https://github.com/dianamariahj/peoplesoft-security-audit-application/blob/main/ROADMAP.md)
+[Screenshots](https://github.com/dianamariahj/peoplesoft-security-audit-application/tree/main/screenshots)
 
 ### Full-Stack Business Management Application
 
 ![Status](https://img.shields.io/badge/Status-Planning-orange?style=flat-square)
 
-An upcoming Django-based web application focused on centralizing business operations, automating workflows, and improving operational efficiency through integrated application services, responsive interfaces, and relational data management.
+An upcoming Django-based web application focused on centralizing business operations, automating workflows, and improving operational efficiency through integrated application services and data management.
 
 ---
 
@@ -75,39 +73,88 @@ An upcoming Django-based web application focused on centralizing business operat
 
 ### Software Development & Engineering
 
-Software development lifecycle (SDLC), requirements analysis, system design, desktop and backend application development, object-oriented programming (OOP), modular architecture, application services, relational database design, data modeling and validation, algorithm development, performance optimization, memoization and caching, debugging, code review, automated testing, software quality assurance, version control, cross-platform development, application packaging, and release engineering.
-
-### Web & Full-Stack Development
-
-HTML, CSS, JavaScript, TypeScript, React, API integration, and web application development. Currently expanding into Django, Django REST Framework, PostgreSQL, object-relational mapping (ORM), database migrations, REST API development, frontend and backend integration, authentication, authorization, and full-stack application architecture.
+- Software development lifecycle (SDLC)
+- Desktop, backend, and web application development
+- Object-oriented programming and modular architecture
+- Requirements analysis and system design
+- Relational database design and data modeling
+- Algorithm development and performance optimization
+- API integration and application services
+- Code review, debugging, and software quality assurance
+- Automated testing and regression validation
+- Cross-platform development, packaging, and deployment
+- Version control and software release management
 
 ### Cybersecurity & Security Operations
 
-Security analysis, security monitoring, security auditing, vulnerability assessment and management, incident response, threat detection, risk assessment, application security, security testing, security control evaluation, and security-conscious software design.
+- Security analysis, monitoring, and auditing
+- Vulnerability assessment and management
+- Incident response and threat detection
+- Risk assessment and security testing
+- Application security and secure software design
+- Security control evaluation and operational security
 
 ### Identity & Access Management (IAM)
 
-Identity governance, user provisioning and deprovisioning, user lifecycle management, access control, role-based access control (RBAC), access reviews and recertification, least privilege, segregation of duties (SoD), access authorization, security role analysis, and audit evidence management.
+- Identity governance and user lifecycle management
+- User provisioning and deprovisioning
+- Access control and authorization
+- Role-based access control (RBAC)
+- Access reviews and recertification
+- Least privilege and segregation of duties (SoD)
+- Security role analysis and audit evidence management
 
 ### Enterprise Applications & IT Operations
 
-Administration, configuration, integration, maintenance, and technical support of diverse enterprise application environments. Application lifecycle management, application infrastructure, system administration, security configuration, technical troubleshooting, root cause analysis, change management, deployment, vendor coordination, cross-functional collaboration, and operational process improvement.
+- Administration and support of enterprise application environments
+- Application security configuration and lifecycle management
+- Application infrastructure and system administration
+- Enterprise application integrations
+- Technical troubleshooting and root cause analysis
+- Change, deployment, and release management
+- Vendor and stakeholder coordination
+- Cross-functional technical collaboration
+- Operational efficiency and process improvement
 
 ### AI Evaluation, Technical Code Review & Software Quality
 
-Large language model (LLM) evaluation, AI-generated code review, code correctness and functionality assessment, software quality and reliability analysis, security-focused code analysis, logical and functional defect identification, AI agent behavior evaluation, reward hacking detection, specification gaming analysis, technical reasoning validation, instruction adherence, AI benchmarking, preference ranking, evaluation rubric application, evidence-based technical assessment, and human-in-the-loop evaluation.
+- Large language model (LLM) evaluation and benchmarking
+- AI-generated code review and correctness assessment
+- Software functionality, reliability, and quality analysis
+- Security-focused code analysis
+- AI agent behavior evaluation
+- Reward hacking and specification gaming detection
+- Technical reasoning and instruction adherence assessment
+- Preference ranking and response quality evaluation
+- Evidence-based technical assessments
+- Human-in-the-loop evaluation
 
 ### AI Agents & Intelligent Automation
 
-AI agent development and experimentation, agent workflow design, task orchestration, workflow automation, prompt engineering, AI-assisted software development, business process automation, human-in-the-loop systems, AI integration, and process optimization.
+- AI agent development and experimentation
+- Agent workflow design and task orchestration
+- Workflow and business process automation
+- Prompt engineering and AI-assisted development
+- Human-in-the-loop systems
+- AI integration and process optimization
 
 ### Network & Infrastructure Security
 
-TCP/IP, network security, firewall concepts, intrusion detection and prevention (IDS/IPS), network traffic analysis, vulnerability scanning, endpoint security, operating system security, encryption, data protection, and infrastructure troubleshooting.
+- TCP/IP and network security
+- Firewall concepts and IDS/IPS
+- Network traffic analysis and vulnerability scanning
+- Endpoint and operating system security
+- Encryption and data protection
+- Infrastructure troubleshooting
 
 ### Technical Documentation & Analysis
 
-Requirements analysis, technical design and architecture documentation, application user guides, technical reviews, security findings and recommendations, root cause analysis, testing and validation documentation, performance benchmarking, audit reporting, release documentation, and application maintenance documentation.
+- Requirements gathering and technical design documentation
+- Application architecture and maintenance documentation
+- Technical reviews and security findings
+- Testing, validation, and performance reporting
+- Application user guides and release documentation
+- Process analysis and improvement
 
 ---
 
