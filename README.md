@@ -9,7 +9,7 @@ I'm passionate about solving real-world technical and operational challenges by 
 My work focuses on building secure, reliable, maintainable solutions that improve operational efficiency, strengthen security processes, enhance software quality, and support business needs.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -187,29 +187,19 @@ The final technology stack and application scope will be determined through requ
 
 ### Web & Full-Stack Development
 
-Existing web development knowledge and actively expanding capabilities include:
-
-- HTML, CSS, and JavaScript
-- TypeScript, React, Angular, and Vue.js
-- Bootstrap and jQuery
-- Python-based web development
-- PHP web development
-- Django web application development
-- Django Model-View-Template (MVT) architecture
-- Django REST Framework
+- Frontend and backend application architecture
+- Responsive web application development
 - REST API design and integration
-- Relational database management using MySQL, PostgreSQL, Oracle Database, Microsoft SQL Server, and SQLite
-- Object-relational mapping (ORM)
-- Database migrations
+- Model-View-Template (MVT) architecture
+- Object-relational mapping (ORM) and database migrations
 - Frontend and backend integration
 - User authentication and authorization
 - Role-based access control
-- Responsive interface development
 - Business application development
 - Web application security
 - Application deployment and maintenance
 
-Django, Django REST Framework, Django ORM, and related full-stack architecture capabilities are areas of active development and practical learning.
+Currently expanding my expertise in Django-based full-stack application architecture and development.
 
 ### Cybersecurity & Security Operations
 
