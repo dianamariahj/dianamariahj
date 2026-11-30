@@ -7,6 +7,7 @@ I'm a technology and cybersecurity professional with hands-on experience in ente
 I'm passionate about solving real-world technical and operational challenges by combining security principles, analytical thinking, software engineering, and intelligent automation.
 
 My work focuses on building secure, reliable, maintainable solutions that improve operational efficiency, strengthen security processes, enhance software quality, and support business needs.
+
 ---
 
 ## About Me
