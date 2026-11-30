@@ -53,23 +53,11 @@ My work focuses on building secure, reliable, maintainable solutions that improv
 
 My professional background spans enterprise technology operations, cybersecurity, access governance, application administration, software development, and technical evaluation.
 
-I enjoy working at the intersection of security, software engineering, and artificial intelligence, particularly where technology can simplify complex processes, reduce manual effort, improve accuracy, and strengthen operational controls.
+I work at the intersection of security, software engineering, and artificial intelligence, developing practical solutions that simplify complex processes, reduce manual effort, improve accuracy, and strengthen operational controls.
 
-My interests extend across desktop applications, web applications, backend systems, intelligent automation, AI agent development, and software quality engineering.
+My engineering approach is incremental and requirements-driven, emphasizing modular architecture, security, data integrity, scalability, and maintainability. I incorporate structured code review, automated testing, continuous validation, performance optimization, and technical documentation throughout the development process.
 
-My approach emphasizes:
-
-- Understanding business and technical requirements.
-- Identifying security risks and operational inefficiencies.
-- Designing practical, scalable, and maintainable solutions.
-- Developing applications and automated workflows.
-- Evaluating software functionality, correctness, and reliability.
-- Reviewing code for quality, security, and technical accuracy.
-- Validating functionality through structured testing.
-- Improving performance without compromising accuracy.
-- Documenting systems for long-term usability and maintenance.
-
-I believe effective technology solutions should be purposeful, reliable, secure, and designed around the people and processes they support.
+I prioritize functionality, accuracy, and reliability over unnecessary complexity, ensuring solutions align with business requirements and the people and processes they support.
 
 ---
 
@@ -309,55 +297,19 @@ The final technology stack and application scope will be determined through requ
 
 ---
 
-## Engineering Approach
-
-I follow an incremental, requirements-driven development approach that emphasizes security, functionality, data integrity, performance, and maintainability.
-
-My development process incorporates modular architecture, structured code review, automated testing, continuous validation, and technical documentation. I prioritize practical solutions over unnecessary complexity while ensuring applications remain reliable, scalable, and aligned with business requirements.
-
----
-
 ## Additional Portfolio Areas
 
 ### Code Review & AI Evaluation Portfolio
 
-Technical reviews and evaluation examples focused on:
-
-- AI-generated code correctness.
-- Software functionality and quality.
-- Security-focused code analysis.
-- Vulnerability assessment.
-- AI agent behavior analysis.
-- Reward hacking and specification gaming.
-- Technical reasoning and response evaluation.
-- Evidence-based software assessment.
-
-Public examples will use appropriate synthetic or independently developed materials.
+A collection of technical code reviews, software assessments, and AI evaluation case studies demonstrating code correctness, software quality, security analysis, technical reasoning, and AI agent behavior assessment, including reward hacking and specification gaming. Public examples will use synthetic or independently developed materials.
 
 ### Agent Automation Lab
 
-Experiments, workflows, and practical projects focused on:
-
-- AI agents.
-- Intelligent workflow automation.
-- Task orchestration.
-- AI-assisted development.
-- Human-in-the-loop systems.
-- Business process automation.
-- AI integration and experimentation.
+A dedicated space for developing and experimenting with AI agents, intelligent automation, and integrated workflows. Projects will demonstrate practical applications of task orchestration, AI-assisted development, human-in-the-loop systems, and business process optimization.
 
 ### Cybersecurity Lab
 
-Hands-on projects and exercises covering:
-
-- Security analysis.
-- Vulnerability assessment.
-- Access control.
-- Security testing.
-- Network security.
-- Application security.
-- Operational security concepts.
-- Security monitoring and investigation.
+A collection of hands-on cybersecurity projects, controlled lab environments, and documented technical exercises demonstrating vulnerability assessment, access control, network and application security, security monitoring, and investigation techniques.
 
 ---
 
@@ -368,27 +320,6 @@ Hands-on projects and exercises covering:
 ### Bachelor of Science (B.S.) in Information Technology
 
 Information Assurance & Security Concentration
-
----
-
-## Professional Interests
-
-- Software Development & Engineering
-- Full-Stack Web Development
-- Backend Development
-- Application Architecture
-- Cybersecurity Engineering
-- Enterprise Applications
-- Identity & Access Governance
-- Application Security
-- Artificial Intelligence
-- AI Evaluation & Benchmarking
-- Technical Code Review
-- Software Quality Engineering
-- AI Agents & Intelligent Automation
-- Database Architecture
-- Business Process Automation
-- Technical Research
 
 ---
 
