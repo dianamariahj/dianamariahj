@@ -274,22 +274,9 @@ Information Assurance & Security Concentration
 
 ## Portfolio Philosophy
 
-My GitHub portfolio reflects my professional experience, technical interests, ongoing learning, and practical application of technology.
+My GitHub portfolio showcases my professional experience, technical expertise, practical problem-solving capabilities, and ongoing development across software engineering, cybersecurity, enterprise technology, artificial intelligence, and automation.
 
-Projects are intended to demonstrate:
-
-- Real-world problem-solving.
-- Requirements analysis and technical design.
-- Software development and engineering.
-- Security-conscious application architecture.
-- Technical code review and software evaluation.
-- Database design and data management.
-- Performance optimization.
-- Automated testing and quality assurance.
-- Application deployment and release management.
-- Technical documentation and maintainability.
-
-Where projects originate from enterprise operational challenges, public materials are limited to appropriate technical summaries, sanitized examples, and synthetic data.
+I am committed to responsible information handling, professional ethics, and confidentiality. Where projects originate from enterprise operational challenges or proprietary technical work, public materials are limited to appropriate technical summaries, sanitized examples, synthetic data, and independently developed demonstrations.
 
 Confidential organizational information, operational datasets, restricted application source code, proprietary evaluation materials, and confidential AI assessment data are excluded.
 
