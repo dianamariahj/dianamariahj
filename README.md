@@ -148,120 +148,69 @@ The final technology stack and application scope will be determined through requ
 
 ### Software Development & Engineering
 
-- Software development lifecycle (SDLC)
-- Requirements analysis and technical design
-- Desktop and backend application development
-- Object-oriented programming (OOP)
-- Modular software architecture, service design, and separation of concerns
-- Relational database design, modeling, and management
-- Data processing, validation, and normalization
-- Algorithm design and optimization
-- Set operations and bitwise programming
-- Memoization and caching
-- Performance benchmarking and profiling
-- Debugging and technical troubleshooting
-- Software quality assurance and automated unit and regression testing
-- Code review and maintainability assessment
-- Version control and source code management
-- Cross-platform application development
-- Application packaging, distribution, and release engineering
+- **Software Engineering:** Software development lifecycle (SDLC), requirements analysis, technical design, and object-oriented programming (OOP).
+- **Application Architecture:** Desktop and backend application development, modular architecture, service design, separation of concerns, and cross-platform development.
+- **Database & Data Engineering:** Relational database design, modeling, management, data processing, validation, and normalization.
+- **Algorithms & Performance:** Algorithm design and optimization, set operations, bitwise programming, memoization, caching, performance benchmarking, and profiling.
+- **Software Quality:** Software quality assurance, debugging, technical troubleshooting, code review, maintainability assessment, and automated unit and regression testing.
+- **Software Delivery:** Version control, source code management, application packaging, distribution, and release engineering.
 
 ### Web & Full-Stack Development
 
-- Frontend and backend architecture and integration
-- Responsive web application development
-- REST API design and integration
-- Model-View-Template (MVT) architecture
-- Object-relational mapping (ORM) and database migrations
-- User authentication, authorization, and role-based access control
-- Business application development
-- Web application security
-- Web application deployment and maintenance
+- **Web Architecture:** Frontend and backend architecture, integration, responsive web development, and business application development.
+- **Backend & Data Integration:** REST API design and integration, Model-View-Template (MVT) architecture, object-relational mapping (ORM), and database migrations.
+- **Web Security:** User authentication, authorization, role-based access control, and web application security.
+- **Application Delivery:** Web application deployment and maintenance.
 
 ### Cybersecurity & Security Operations
 
-- Security analysis, monitoring, and threat detection
-- Security auditing, testing, and control evaluation
-- Vulnerability assessment and management
-- Incident response
-- Risk assessment
-- Application security and secure software design
-- Security findings and recommendations
-- Operational security improvement
+- **Security Operations:** Security analysis, monitoring, threat detection, and incident response.
+- **Security Assessment:** Security auditing, testing, vulnerability assessment and management, risk assessment, and control evaluation.
+- **Application Security:** Secure software design and application security.
+- **Security Improvement:** Security findings, recommendations, and operational security improvement.
 
 ### Identity & Access Management (IAM)
 
-- Identity and access governance
-- User lifecycle management, provisioning, and deprovisioning
-- Access control, authorization, and role-based access control (RBAC)
-- Access reviews and recertification
-- Least privilege principles
-- Segregation of duties (SoD)
-- Security role analysis and access validation
-- Audit evidence management
-- Enterprise application access administration
+- **Identity Governance:** Identity and access governance, user lifecycle management, provisioning, and deprovisioning.
+- **Access Management:** Access control, authorization, role-based access control (RBAC), least privilege, and segregation of duties (SoD).
+- **Access Assurance:** Access reviews, recertification, security role analysis, and access validation.
+- **Enterprise Access Administration:** Enterprise application access administration and audit evidence management.
 
 ### Enterprise Applications & IT Operations
 
-- Enterprise application administration and support
-- Application security configuration
-- Application lifecycle management
-- System administration and technical troubleshooting
-- Application deployment and maintenance
-- Change and release management
-- Enterprise application integration
-- Vendor and stakeholder coordination
-- Cross-functional technical collaboration
+- **Application Administration:** Enterprise application administration, support, lifecycle management, and security configuration.
+- **Technical Operations:** System administration, technical troubleshooting, application deployment, and maintenance.
+- **Enterprise Integration & Delivery:** Enterprise application integration, change management, and release management.
+- **Technical Collaboration:** Vendor and stakeholder coordination and cross-functional technical collaboration.
 
 ### AI Evaluation, Technical Code Review & Software Quality
 
-- Large language model (LLM) and AI-generated response evaluation
-- AI-generated code review, correctness, functionality, and defect identification
-- Software quality, reliability, and maintainability assessment
-- Technical reasoning validation
-- AI agent behavior and anomaly evaluation
-- Reward hacking detection and specification gaming analysis
-- Security-focused code analysis
-- Technical instruction adherence assessment
-- Evidence-based evaluation and structured technical reporting
-- AI benchmarking
-- Preference ranking
-- Evaluation rubric application
-- Human-in-the-loop evaluation
+- **AI Evaluation:** Large language model (LLM) and AI-generated response evaluation, technical reasoning validation, and technical instruction adherence assessment.
+- **Technical Code Review:** AI-generated code review, correctness, functionality, defect identification, and security-focused code analysis.
+- **Software Quality:** Software reliability, quality, and maintainability assessment.
+- **AI Agent Behavior:** Behavioral and anomaly evaluation, reward hacking detection, and specification gaming analysis.
+- **Evaluation Methodologies:** AI benchmarking, preference ranking, evaluation rubric application, and human-in-the-loop evaluation.
+- **Technical Reporting:** Evidence-based evaluation and structured technical reporting.
 
 ### AI Agents & Intelligent Automation
 
-- AI agent development, integration, and experimentation
-- Agent workflow design and task orchestration
-- Intelligent workflow and task automation
-- Prompt engineering
-- AI-assisted software development
-- Business process automation and optimization
-- Human-in-the-loop systems
+- **AI Agent Engineering:** AI agent development, integration, experimentation, workflow design, and task orchestration.
+- **Intelligent Automation:** Intelligent workflow and task automation, business process automation, and optimization.
+- **AI-Assisted Engineering:** Prompt engineering, AI-assisted software development, and human-in-the-loop systems.
 
 ### Network & Infrastructure Security
 
-- TCP/IP and network security
-- Firewall concepts
-- Intrusion detection and prevention (IDS/IPS)
-- Network traffic analysis
-- Vulnerability scanning
-- Endpoint and operating system security
-- Encryption and data protection
-- Infrastructure security fundamentals
-- Network and system troubleshooting
+- **Network Security:** TCP/IP, firewall concepts, intrusion detection and prevention (IDS/IPS), and network traffic analysis.
+- **Infrastructure Protection:** Vulnerability scanning, endpoint security, operating system security, and infrastructure security fundamentals.
+- **Data Protection:** Encryption and data protection.
+- **Technical Operations:** Network and system troubleshooting.
 
 ### Technical Documentation & Analysis
 
-- Requirements gathering and analysis
-- Technical design and architecture documentation
-- Application user guides and maintenance documentation
-- Technical assessment, findings, and recommendations
-- Root cause analysis
-- Testing, validation, and performance benchmark documentation
-- Process improvement
-- Release documentation
-- Security audit reporting
+- **Technical Analysis:** Requirements gathering and analysis, technical assessment, root cause analysis, findings, and recommendations.
+- **System Documentation:** Technical design, application architecture, user guides, and maintenance documentation.
+- **Quality & Release Documentation:** Testing, validation, performance benchmark documentation, and release documentation.
+- **Operational Documentation:** Process improvement and security audit reporting.
 
 ---
 
